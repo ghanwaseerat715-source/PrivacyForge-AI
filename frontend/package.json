@@ -1,0 +1,6 @@
+{
+  "name":"privacyforge-ai-frontend","private":true,"version":"1.0.0","type":"module",
+  "scripts":{"dev":"vite --host 0.0.0.0","build":"tsc && vite build","test":"vitest run"},
+  "dependencies":{"@vitejs/plugin-react":"latest","vite":"latest","typescript":"latest","react":"latest","react-dom":"latest","recharts":"latest","lucide-react":"latest"},
+  "devDependencies":{"vitest":"latest","@testing-library/react":"latest","jsdom":"latest","@types/react":"latest","@types/react-dom":"latest"}
+}
